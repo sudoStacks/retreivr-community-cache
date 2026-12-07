@@ -3,6 +3,16 @@
   "schema_version": 1,
   "sources": [
     {
+      "candidate_id": "92a70VikjOQ",
+      "candidate_url": "https://www.youtube.com/watch?v=92a70VikjOQ",
+      "confidence": 1.0,
+      "last_verified_at": "2026-12-07T18:20:41+00:00",
+      "retreivr_version": "v1.1.18",
+      "source": "youtube",
+      "verified_by": "successful_playback",
+      "video_id": "92a70VikjOQ"
+    },
+    {
       "candidate_id": "d3b57904777437d8",
       "candidate_url": "https://www.youtube.com/watch?v=TNvkc_o74jw",
       "confidence": 1.0,
@@ -15,5 +25,5 @@
       "video_id": "TNvkc_o74jw"
     }
   ],
-  "updated_at": "2026-08-22T17:53:42+00:00"
+  "updated_at": "2026-12-07T19:17:59+00:00"
 }
