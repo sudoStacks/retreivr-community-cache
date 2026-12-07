@@ -1,0 +1,17 @@
+{
+  "recording_mbid": "d177c16d-0e60-42cb-bef9-e127e21c62dd",
+  "schema_version": 1,
+  "sources": [
+    {
+      "candidate_id": "tWSgylrcVU4",
+      "candidate_url": "https://youtube.com/watch?v=tWSgylrcVU4",
+      "confidence": 1.0,
+      "last_verified_at": "2026-12-07T18:08:34+00:00",
+      "retreivr_version": "v1.1.18",
+      "source": "youtube",
+      "verified_by": "successful_playback",
+      "video_id": "tWSgylrcVU4"
+    }
+  ],
+  "updated_at": "2026-12-07T18:18:05+00:00"
+}
