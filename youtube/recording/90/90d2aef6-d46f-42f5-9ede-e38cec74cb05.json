@@ -1,0 +1,17 @@
+{
+  "recording_mbid": "90d2aef6-d46f-42f5-9ede-e38cec74cb05",
+  "schema_version": 1,
+  "sources": [
+    {
+      "candidate_id": "dqD_AvL9UKs",
+      "candidate_url": "https://www.youtube.com/watch?v=dqD_AvL9UKs",
+      "confidence": 1.0,
+      "last_verified_at": "2026-12-07T18:55:09+00:00",
+      "retreivr_version": "v1.1.18",
+      "source": "youtube",
+      "verified_by": "successful_playback",
+      "video_id": "dqD_AvL9UKs"
+    }
+  ],
+  "updated_at": "2026-12-07T19:17:59+00:00"
+}

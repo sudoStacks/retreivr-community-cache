@@ -13,7 +13,17 @@
       "source": "youtube",
       "verified_by": "retreivr",
       "video_id": "hd_K7GozkRo"
+    },
+    {
+      "candidate_id": "8DbhEzw8zto",
+      "candidate_url": "https://www.youtube.com/watch?v=8DbhEzw8zto",
+      "confidence": 0.84,
+      "last_verified_at": "2026-12-07T18:40:46+00:00",
+      "retreivr_version": "v1.1.18",
+      "source": "youtube",
+      "verified_by": "successful_playback",
+      "video_id": "8DbhEzw8zto"
     }
   ],
-  "updated_at": "2026-08-21T03:53:45+00:00"
+  "updated_at": "2026-12-07T19:18:00+00:00"
 }

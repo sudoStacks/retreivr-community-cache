@@ -1,0 +1,17 @@
+{
+  "recording_mbid": "1e7825b0-3c67-4a85-b8fa-5e3f8f0ed3f1",
+  "schema_version": 1,
+  "sources": [
+    {
+      "candidate_id": "Boo48VH3tdk",
+      "candidate_url": "https://youtube.com/watch?v=Boo48VH3tdk",
+      "confidence": 1.0,
+      "last_verified_at": "2026-12-07T18:08:34+00:00",
+      "retreivr_version": "v1.1.18",
+      "source": "youtube",
+      "verified_by": "successful_playback",
+      "video_id": "Boo48VH3tdk"
+    }
+  ],
+  "updated_at": "2026-12-07T18:18:04+00:00"
+}
